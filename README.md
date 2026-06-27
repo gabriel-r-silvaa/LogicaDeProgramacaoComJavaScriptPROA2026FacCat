@@ -14,7 +14,7 @@ Resoluções dos exercícios da **Apostila de Exercícios de Algoritmos e Progra
 ## 📁 Estrutura do Projeto
 
 ```
-flavia-algoritmos-js/
+faccat-algoritmos-js/
 ├── secao-01-logica/          → Exercícios 1 e 2 (lógica e trace)
 ├── secao-02-operadores/      → Exercícios 5 ao 14 (operadores aritméticos)
 ├── secao-03-formulas/        → Exercícios 15 ao 21 (horizontalização)
