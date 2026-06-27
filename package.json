@@ -1,0 +1,10 @@
+{
+  "name": "flavia-algoritmos-js",
+  "version": "1.0.0",
+  "description": "Apostila de Exercícios de Algoritmos e Programação - Profa. Flávia Pereira de Carvalho (2013) resolvidos em JavaScript",
+  "keywords": ["algoritmos", "logica-de-programacao", "javascript", "proa2026"],
+  "license": "MIT",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
